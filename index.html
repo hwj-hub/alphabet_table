@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#2456c9">
 <title>알파벳 표 · 순서와 대문자 소문자, 쓰는 순서, 퀴즈, 쓰기 연습장 PDF (무료)</title>
-<meta name="description" content="알파벳 26자를 순서대로, 대문자와 소문자 짝으로 보는 표예요. 칸을 누르면 쓰는 순서가 움직이고 이름과 낱말을 읽어 줘요. 가리고 외우기, 대소문자 짝·다음 글자 퀴즈, 네 줄 공책에 따라 쓰기, A4 쓰기 연습장과 시험지 PDF, 이름 철자 부르기까지. 설치·가입 없이 무료.">
+<meta name="description" content="알파벳 26자를 순서대로, 대문자와 소문자 짝으로 보는 표예요. 칸을 누르면 쓰는 순서가 움직이고 이름과 낱말을 읽어 줘요. 가리고 외우기, 대소문자 짝·다음 글자 퀴즈, 네 줄 공책에 따라 쓰기, 초등 저학년용 쉬운 낱말 80개, A4 쓰기 연습장과 시험지 PDF, 이름 철자 부르기까지. 설치·가입 없이 무료.">
 <meta property="og:title" content="알파벳 표 — 보고, 외우고, 써 보기">
 <meta property="og:description" content="대문자·소문자 순서표, 외우기 퀴즈, 네 줄 공책 따라 쓰기, A4 연습장 PDF까지.">
 <meta property="og:type" content="website">
@@ -205,8 +205,8 @@ input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent)!
 /* ══════════ 표 ══════════ */
 .gl{display:block;overflow:visible}
 .gl path{fill:none;stroke:currentColor;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
-.gl .ru,#wB .ru{stroke:var(--rule);stroke-width:1.3;stroke-linecap:butt}
-.gl .ru.m,#wB .ru.m{stroke-dasharray:5 5}.gl .ru.b,#wB .ru.b{stroke:var(--rule2);stroke-width:1.9}
+.gl .ru,.wb .ru,#eL .ru{stroke:var(--rule);stroke-width:1.3;stroke-linecap:butt}
+.gl .ru.m,.wb .ru.m,#eL .ru.m{stroke-dasharray:5 5}.gl .ru.b,.wb .ru.b,#eL .ru.b{stroke:var(--rule2);stroke-width:1.9}
 .setr{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 12px;align-items:center}
 .setr .chips{gap:6px}
 .chk{display:inline-flex;align-items:center;gap:6px;min-height:42px;font-size:13.5px;font-weight:700;cursor:pointer}
@@ -278,20 +278,45 @@ input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent)!
 .wt{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px;font-size:17px;font-weight:800}
 .wt b{color:var(--accent);font-size:24px;font-family:Arial,sans-serif}
 #wS{margin:0 0 9px;font-size:13px;font-weight:600;color:var(--muted);line-height:1.5;min-height:39px}
-#wB{position:relative;width:100%;max-width:330px;margin:0 auto;aspect-ratio:176/188;border-radius:16px;border:2px solid var(--line);background:var(--card2);touch-action:none;cursor:crosshair;color:var(--accent);user-select:none;-webkit-user-select:none}
-#wB svg{display:block;width:100%;height:100%}
-#wB path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:9}
-#wB .bg{stroke:color-mix(in srgb,var(--fg) 17%,var(--card2));opacity:1}
-#wB .fg{stroke:var(--accent)}
-#wB .hi{stroke:#ff9f43}
-#wB .ink{stroke:var(--accent);stroke-width:7.6}
+.wb{position:relative;width:100%;max-width:330px;margin:0 auto;aspect-ratio:176/188;border-radius:16px;border:2px solid var(--line);background:var(--card2);touch-action:none;cursor:crosshair;color:var(--accent);user-select:none;-webkit-user-select:none}
+.wb svg{display:block;width:100%;height:100%}
+.wb path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:9}
+.wb .bg{stroke:color-mix(in srgb,var(--fg) 17%,var(--card2));opacity:1}
+.wb .fg{stroke:var(--accent)}
+.wb .hi{stroke:#ff9f43}
+.wb .ink{stroke:var(--accent);stroke-width:7.6}
 .nm circle{fill:var(--card);stroke:var(--muted);stroke-width:1}
 .nm text{font-size:10.5px;font-weight:800;text-anchor:middle;fill:var(--fg)}
 .nm.now circle{fill:#ffd166;stroke:#b45309}.nm.now text{fill:#3a1c00}
 .nm.ok{opacity:.35}
-#wM{margin:10px 0;text-align:center;font-size:14px;font-weight:700;min-height:44px;display:flex;align-items:center;justify-content:center}
-#wM.ok{color:var(--ok);font-weight:800}
-#writeCard .actions .btn{flex:1 1 90px;padding:8px}
+.wm{margin:10px 0;text-align:center;font-size:14px;font-weight:700;min-height:44px;display:flex;align-items:center;justify-content:center}
+.wm.ok{color:var(--ok);font-weight:800}
+#writeCard .actions .btn,#easyCard .actions .btn{flex:1 1 90px;padding:8px}
+/* ══════════ 쉬운 낱말 ══════════ */
+.ez{display:grid;gap:14px}
+@media (min-width:700px){.ez{grid-template-columns:minmax(0,1fr) 330px;align-items:start}}
+#eW{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:0 -4px}
+.ew{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:86px;min-width:0;padding:7px 1px 6px;font:inherit;color:var(--fg);border-radius:13px;border:1.5px solid var(--line);background:var(--card2);cursor:pointer;line-height:1.3}
+.ew:hover{border-color:var(--accent)}
+.ew.on{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 13%,var(--card));box-shadow:inset 0 0 0 1px var(--accent)}
+.ew:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ew span,.ezd span{font-family:'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif}
+.ew span{font-size:26px;line-height:1.25}
+.ew b{font-size:14.5px;font-weight:800;white-space:nowrap}
+.ew i{font-style:normal;font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap;letter-spacing:-.3px}
+.ew em{position:absolute;right:4px;top:3px;font-style:normal;font-size:11px;font-weight:800;line-height:17px;width:17px;border-radius:50%;background:var(--ok);color:var(--card)}
+@media (min-width:700px){#eW{grid-template-columns:repeat(2,minmax(0,1fr));margin:0}.ew{min-height:110px}.ew span{font-size:32px}.ew b{font-size:18px}.ew i{font-size:13px}}
+#eL{max-width:330px;margin:0 auto 8px}
+#eL svg{display:block;width:100%;height:auto}
+#eL path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:8}
+#eL .bg{stroke:color-mix(in srgb,var(--fg) 20%,var(--card))}
+#eL .ink{stroke:var(--accent)}
+#eL rect{fill:color-mix(in srgb,#ffd166 45%,var(--card))}
+.ezd{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;cursor:default}
+.ezd span{font-size:112px;line-height:1.2}
+.ezd b{font-size:40px;font-weight:800;line-height:1.2;color:var(--accent)}
+.ezd i{font-style:normal;font-size:18px;font-weight:700;color:var(--muted)}
+#eP{display:block;margin:10px auto 0}
 /* ══════════ 연습장 ══════════ */
 .pv{display:grid;gap:14px}
 @media (min-width:700px){.pv{grid-template-columns:minmax(0,1fr) 300px}}
@@ -318,12 +343,12 @@ kbd{display:inline-block;font:inherit;font-size:.92em;font-weight:800;padding:0 
 /* 안내는 위쪽에 — 아래에 붙어 다니는 고른 문자 칸을 가리지 않게 */
 #toast,body.anch #toast{bottom:auto;top:calc(14px + env(safe-area-inset-top));transform:translate(-50%,-20px)}
 #toast.show{transform:translate(-50%,0)}
-@media (max-width:350px){#dkO{display:none}#dock{gap:6px;padding:8px}#dkG{width:50px;height:50px}.dkb{gap:3px}.dkb .btn{min-width:36px;padding:2px;font-size:15px}}
+@media (max-width:350px){#eW{gap:4px;margin:0 -8px}.ew b{font-size:12.5px;letter-spacing:-.3px}.ew i{font-size:11.5px}#dkO{display:none}#dock{gap:6px;padding:8px}#dkG{width:50px;height:50px}.dkb{gap:3px}.dkb .btn{min-width:36px;padding:2px;font-size:15px}}
 
 .abt td:first-child{font-family:Arial,sans-serif;font-size:17px;font-weight:800;color:var(--accent);white-space:nowrap}
 .tbl table{min-width:0}
 .abt td:first-child{min-width:84px;white-space:normal;word-break:normal}
-#writeCard .actions .btn{font-size:13.5px}
+#writeCard .actions .btn,#easyCard .actions .btn{font-size:13.5px}
 @media (max-width:480px){.setr{gap:6px 8px;margin-bottom:9px}.setr .chips{gap:5px}.setr .chip{font-size:12.5px;padding:6px 10px;min-height:38px}.kc{padding-top:14px;min-height:88px}#qE3 .kc{padding-top:8px}#dkO{font-size:11.5px;letter-spacing:-.6px}}
 </style>
 </head>
@@ -358,6 +383,20 @@ kbd{display:inline-block;font:inherit;font-size:.92em;font-weight:800;padding:0 
     </div>
   </section>
 
+  <!-- ══════════ 쉬운 낱말 ══════════ -->
+  <section class="card" id="easyCard">
+    <h2>🐣 쉬운 낱말 따라 쓰기</h2>
+    <p class="disc" style="margin:0 0 12px">처음 영어를 쓰는 초등 저학년용이에요. 그림을 고르고 한 글자씩 쓰면 낱말이 완성돼요.</p>
+    <div class="chips" id="eT" style="margin:0 0 12px"></div>
+    <div class="ez"><div id="eW"></div><div>
+      <div id="eL" role="img"></div>
+      <div id="eB" class="wb" role="img" aria-label="손가락이나 마우스로 낱말을 한 글자씩 따라 쓰는 칸"></div>
+      <p id="eM" class="wm" aria-live="polite"></p>
+      <div class="actions"><button class="btn" id="eS" type="button">🔊 듣기</button><button class="btn" id="eA" type="button">▶ 순서 보기</button><button class="btn" id="eR" type="button">이 글자 다시</button><button class="btn pri" id="eX" type="button">다음 낱말 →</button></div>
+      <button class="mini" id="eP" type="button">🖨️ 이 낱말들로 A4 연습장</button>
+    </div></div>
+  </section>
+
   <!-- ══════════ 퀴즈 ══════════ -->
   <section class="card" id="quizCard">
     <h2>🎯 외우기 퀴즈</h2>
@@ -387,7 +426,8 @@ kbd{display:inline-block;font:inherit;font-size:.92em;font-weight:800;padding:0 
   <section class="card" id="sheetCard">
     <h2>🖨️ A4 쓰기 연습장·시험지</h2>
     <div class="pv"><div>
-      <div class="fld"><span class="fl">종류</span><div class="chips" id="sK"><button class="chip" type="button" data-v="write">쓰기 연습장</button><button class="chip" type="button" data-v="word">이름·낱말</button><button class="chip" type="button" data-v="chart">한 장 표</button><button class="chip" type="button" data-v="test">빈칸 시험지</button></div></div>
+      <div class="fld"><span class="fl">종류</span><div class="chips" id="sK"><button class="chip" type="button" data-v="write">쓰기 연습장</button><button class="chip" type="button" data-v="easy">쉬운 낱말</button><button class="chip" type="button" data-v="word">이름·낱말</button><button class="chip" type="button" data-v="chart">한 장 표</button><button class="chip" type="button" data-v="test">빈칸 시험지</button></div></div>
+      <div class="fld hide" id="sEf"><span class="fl">갈래 <em>한 쪽에 열 낱말</em></span><div class="chips" id="sE"></div></div>
       <div class="fld" id="sGf"><span class="fl">범위</span><div class="chips" id="sG"><button class="chip" type="button" data-v="base">알파벳 26자</button><button class="chip" type="button" data-v="duo">두 글자 소리</button></div></div>
       <div class="fld" id="sTf"><span class="fl">글자</span><div class="chips" id="sT"><button class="chip" type="button" data-v="b">대·소문자</button><button class="chip" type="button" data-v="h">대문자</button><button class="chip" type="button" data-v="k">소문자</button></div></div>
       <div class="fld" id="sNf"><span class="fl">흐린 글자 <em>따라 쓰는 칸</em></span><div class="chips" id="sN"><button class="chip" type="button" data-v="2">2칸</button><button class="chip" type="button" data-v="4">4칸</button><button class="chip" type="button" data-v="9">모두</button></div></div>
@@ -425,8 +465,8 @@ kbd{display:inline-block;font:inherit;font-size:.92em;font-weight:800;padding:0 
     <h2>✍️ 따라 쓰기</h2>
     <div class="wt"><span id="wT"></span><button class="mini" id="wC" type="button"></button><label class="chk"><input id="wN" type="checkbox" checked>번호</label></div>
     <p id="wS"></p>
-    <div id="wB" role="img" aria-label="손가락이나 마우스로 따라 쓰는 칸"></div>
-    <p id="wM" aria-live="polite"></p>
+    <div id="wB" class="wb" role="img" aria-label="손가락이나 마우스로 따라 쓰는 칸"></div>
+    <p id="wM" class="wm" aria-live="polite"></p>
     <div class="actions"><button class="btn" id="wA" type="button">▶ 순서 보기</button><button class="btn" id="wR" type="button">지우기</button><button class="btn" id="wP" type="button">← 앞 글자</button><button class="btn pri" id="wX" type="button">다음 글자 →</button></div>
   </section>
 </aside>
@@ -527,7 +567,7 @@ kbd{display:inline-block;font:inherit;font-size:.92em;font-weight:800;padding:0 
 "use strict";
 /* ════════════════════════════════════════════════════════════
    알파벳 표 — 라이브러리 없이 순수 JS, 서버 없음
-   표 · 외우기 퀴즈 · 네 줄 공책 따라 쓰기 · A4 쓰기 연습장 · 이름·이메일 철자 부르기
+   표 · 외우기 퀴즈 · 네 줄 공책 따라 쓰기 · 쉬운 낱말 · A4 쓰기 연습장 · 이름·이메일 철자 부르기
    자주 틀린 글자와 고른 범위는 이 브라우저(localStorage)에만 남는다
    ════════════════════════════════════════════════════════════ */
 const $ = id => document.getElementById(id);
@@ -855,21 +895,18 @@ function initChart() {
 /* ════════════════════════════════════════════════════════════
    따라 쓰기 — 네 줄 공책 위에 한 획씩 긋고 시작·끝·모양을 견준다
    ════════════════════════════════════════════════════════════ */
-const WR = { ch: 'A', i: 0, ink: [], cur: null, busy: false, miss: 0, demo: false }, WB = { w: 176, y: -20, h: 188 };
+const WR = { ch: 'A', i: 0, ink: [], cur: null, busy: false, miss: 0, demo: false, live: 'wL' }, WB = { w: 176, y: -20, h: 188 };
 function setWrite(ch) { WR.ch = ch; WR.i = 0; WR.ink = []; WR.cur = null; WR.busy = false; WR.miss = 0; WR.demo = false; $('wB')._an = ($('wB')._an || 0) + 1; drawWrite(); }
 function drawWrite() {
-  const D = pathsOf(WR.ch), n = D.length, c = BYK.get(WR.ch), done = WR.i >= n;
+  const n = pathsOf(WR.ch).length, c = BYK.get(WR.ch), done = WR.i >= n;
   $('wT').innerHTML = '<b>' + WR.ch + '</b> ' + c.ko; $('wS').textContent = c.tip + '.';
   $('wC').classList.toggle('hide', c.g === 'duo'); $('wC').textContent = (isUp(WR.ch) ? '소문자 ' : '대문자 ') + swapCase(WR.ch);
-  $('wB').innerHTML = '<svg viewBox="' + vbOf(WR.ch, WB.w, WB.y, WB.h) + '">' + ruled(WR.ch, WB.w) + '<path class="bg" d="' + D.join('') + '"/>' +
-    (WR.demo && !done ? '<path class="hi" d="' + D[WR.i] + '"/>' : '') + WR.ink.map(k => '<path class="ink" d="' + k + '"/>').join('') +
-    ($('wN').checked ? numPos(WR.ch).map((p, i) => '<g class="nm' + (i < WR.i ? ' ok' : i === WR.i ? ' now' : '') + '"><circle cx="' + r1(p[0]) + '" cy="' + r1(p[1]) + '" r="7.6"/><text x="' + r1(p[0]) + '" y="' + r1(p[1] + 3.8) + '">' + (i + 1) + '</text></g>').join('') : '') +
-    '<path class="ink" id="wL" d=""/></svg>';
+  $('wB').innerHTML = padSvg(WR, $('wN').checked);
   $('wM').textContent = done ? '다 썼어요! ' + n + '획' + (WR.miss ? ', 다시 그은 획 ' + WR.miss + '번' : ', 한 번에 모두 맞았어요') : n === 1 ? '한 획으로 이어서 그어 보세요' : n + '획 가운데 ' + (WR.i + 1) + '번째 획을 그어 보세요';
   $('wM').classList.toggle('ok', done);
 }
-function judge(L, k) {      /* true 면 맞은 획. 좌표는 네 줄 공책 단위(대문자 높이 100) */
-  const all = strokesOf(WR.ch), N = 24, A = even(all[k], N), B = even(L, N), d = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]);
+function judge(L, k, ch) {      /* true 면 맞은 획. 좌표는 네 줄 공책 단위(대문자 높이 100) */
+  const all = strokesOf(ch || WR.ch), N = 24, A = even(all[k], N), B = even(L, N), d = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]);
   const far = C => { let m = 0; for (let i = 0; i < N; i++) m += d(C[i], B[i]); return m / N; }, m = far(A);
   let near = 999; for (let j = k + 1; j < all.length; j++) near = Math.min(near, far(even(all[j], N)));
   if (near < 17 && m > 9 && near < m - 4) return 'order';
@@ -878,28 +915,97 @@ function judge(L, k) {      /* true 면 맞은 획. 좌표는 네 줄 공책 단
   if (m < 19 && d(A[0], B[0]) < 32 && d(A[N - 1], B[N - 1]) < clamp(A.len * .4, 12, 32) && B.len > A.len * .6) return true;
   return 'shape';
 }
+/* 한 글자를 긋는 칸 — 글자 따라 쓰기(WR)와 쉬운 낱말(EZ)이 함께 쓴다. S 는 {ch, i, ink, cur, busy, miss, demo, live} */
+function padSvg(S, nums) {
+  const D = pathsOf(S.ch), done = S.i >= D.length;
+  return '<svg viewBox="' + vbOf(S.ch, WB.w, WB.y, WB.h) + '">' + ruled(S.ch, WB.w) + '<path class="bg" d="' + D.join('') + '"/>' +
+    (S.demo && !done ? '<path class="hi" d="' + D[S.i] + '"/>' : '') + S.ink.map(k => '<path class="ink" d="' + k + '"/>').join('') +
+    (nums ? numPos(S.ch).map((p, i) => '<g class="nm' + (i < S.i ? ' ok' : i === S.i ? ' now' : '') + '"><circle cx="' + r1(p[0]) + '" cy="' + r1(p[1]) + '" r="7.6"/><text x="' + r1(p[0]) + '" y="' + r1(p[1] + 3.8) + '">' + (i + 1) + '</text></g>').join('') : '') +
+    '<path class="ink" id="' + S.live + '" d=""/></svg>';
+}
+/* o: {off 긋지 못할 때, again 다 쓴 칸을 다시 누를 때, draw 다시 그리기, msg 안내 칸, done 글자를 다 썼을 때} */
+function padOn(B, S, o) {
+  const pt = e => { const r = B.querySelector('svg').getBoundingClientRect(), x0 = shapeOf(S.ch).w / 2 - WB.w / 2; return [x0 + (e.clientX - r.left) / r.width * WB.w, WB.y + (e.clientY - r.top) / r.height * WB.h]; };
+  B.addEventListener('pointerdown', e => { if (S.busy || (o.off && o.off())) return; if (S.i >= strokesOf(S.ch).length) o.again(); e.preventDefault(); try { B.setPointerCapture(e.pointerId); } catch (q) { /* 무시 */ } S.cur = [pt(e)]; });
+  B.addEventListener('pointermove', e => { if (!S.cur) return; const E = e.getCoalescedEvents ? e.getCoalescedEvents() : []; (E.length ? E : [e]).forEach(v => S.cur.push(pt(v))); $(S.live).setAttribute('d', 'M' + S.cur.map(p => r1(p[0]) + ' ' + r1(p[1])).join('L')); });
+  const up = () => {
+    const L = S.cur; S.cur = null; if (!L) return;
+    const A = strokesOf(S.ch), dot = even(A[S.i], 4).len < 3, len = even(L, 8).len;
+    if (!dot && len < 5) { o.draw(); return; }
+    const r = judge(L, S.i, S.ch);
+    if (r === true) { S.ink.push(dot ? 'M' + r1(L[0][0]) + ' ' + r1(L[0][1]) + 'h.01' : smooth(even(L, Math.round(clamp(len / 9, 4, 26))))); S.i++; S.demo = false; o.draw(); if (S.i >= A.length) o.done(); return; }
+    S.miss++; S.demo = true; o.draw();
+    o.msg.textContent = r === 'dir' ? ('OQo'.includes(S.ch) ? '반대로 그었어요. 번호가 있는 쪽부터 돌려 그어요.' : '반대쪽에서 시작했어요. 번호가 있는 쪽부터 그어요.') : r === 'order' ? '순서가 달라요. 색이 칠해진 ' + (S.i + 1) + '번째 획이 먼저예요.' : dot ? '점은 색이 칠해진 자리에 콕 찍어요.' : '조금 벗어났어요. 색이 칠해진 획을 끝까지 따라 그어 보세요.';
+  };
+  B.addEventListener('pointerup', up); B.addEventListener('pointercancel', () => { S.cur = null; o.draw(); });
+}
+/* 순서 보기 — 다 보여 준 뒤 다시 쓸 수 있게 */
+async function padShow(B, S, reset) {
+  reset(); S.busy = true; const ch = S.ch, id = (B._an || 0) + 1;
+  await animate(B, ch, .8, WB.w, WB.y, WB.h, true); await sleep(500); if (B._an === id && S.busy) { S.busy = false; reset(); }
+}
 function initWrite() {
   const B = $('wB');
-  const pt = e => { const r = B.querySelector('svg').getBoundingClientRect(), x0 = shapeOf(WR.ch).w / 2 - WB.w / 2; return [x0 + (e.clientX - r.left) / r.width * WB.w, WB.y + (e.clientY - r.top) / r.height * WB.h]; };
-  B.addEventListener('pointerdown', e => { if (WR.busy) return; if (WR.i >= strokesOf(WR.ch).length) setWrite(WR.ch); e.preventDefault(); try { B.setPointerCapture(e.pointerId); } catch (q) { /* 무시 */ } WR.cur = [pt(e)]; });
-  B.addEventListener('pointermove', e => { if (!WR.cur) return; const E = e.getCoalescedEvents ? e.getCoalescedEvents() : []; (E.length ? E : [e]).forEach(v => WR.cur.push(pt(v))); $('wL').setAttribute('d', 'M' + WR.cur.map(p => r1(p[0]) + ' ' + r1(p[1])).join('L')); });
-  const up = () => {
-    const L = WR.cur; WR.cur = null; if (!L) return;
-    const S = strokesOf(WR.ch), dot = even(S[WR.i], 4).len < 3, len = even(L, 8).len;
-    if (!dot && len < 5) { drawWrite(); return; }
-    const r = judge(L, WR.i);
-    if (r === true) { WR.ink.push(dot ? 'M' + r1(L[0][0]) + ' ' + r1(L[0][1]) + 'h.01' : smooth(even(L, Math.round(clamp(len / 9, 4, 26))))); WR.i++; WR.demo = false; drawWrite(); if (WR.i >= S.length) speak(sayOf(WR.ch), true); return; }
-    WR.miss++; WR.demo = true; drawWrite();
-    $('wM').textContent = r === 'dir' ? (d => d ? '반대로 그었어요. 번호가 있는 쪽부터 돌려 그어요.' : '반대쪽에서 시작했어요. 번호가 있는 쪽부터 그어요.')('OQo'.includes(WR.ch)) : r === 'order' ? '순서가 달라요. 색이 칠해진 ' + (WR.i + 1) + '번째 획이 먼저예요.' : dot ? '점은 색이 칠해진 자리에 콕 찍어요.' : '조금 벗어났어요. 색이 칠해진 획을 끝까지 따라 그어 보세요.';
-  };
-  B.addEventListener('pointerup', up); B.addEventListener('pointercancel', () => { WR.cur = null; drawWrite(); });
+  padOn(B, WR, { again: () => setWrite(WR.ch), draw: drawWrite, msg: $('wM'), done: () => speak(sayOf(WR.ch), true) });
   $('wN').addEventListener('change', drawWrite);
   $('wR').addEventListener('click', () => setWrite(WR.ch));
   $('wC').addEventListener('click', () => pick(swapCase(WR.ch), false));
-  $('wA').addEventListener('click', async () => { setWrite(WR.ch); WR.busy = true; const ch = WR.ch; await animate(B, ch, .8, WB.w, WB.y, WB.h, true); await sleep(500); if (WR.ch === ch && WR.busy) { WR.busy = false; drawWrite(); } });
+  $('wA').addEventListener('click', () => padShow(B, WR, () => setWrite(WR.ch)));
   const go = d => { const c0 = BYK.get(WR.ch), L = ROWS[c0.g].flatMap(r => r.cells), c = L[(L.indexOf(c0) + d + L.length) % L.length]; pick(isUp(WR.ch) ? c.h : c.k, false); };
   $('wP').addEventListener('click', () => go(-1)); $('wX').addEventListener('click', () => go(1));
   setWrite(ST.cur);
+}
+
+/* ════════════════════════════════════════════════════════════
+   쉬운 낱말 — 초등 저학년용. 그림을 고르고 한 글자씩 따라 써서 낱말을 완성한다
+   갈래마다 열 낱말(연습장 한 쪽), 모두 소문자 여섯 자 이하
+   ════════════════════════════════════════════════════════════ */
+const EASY = `animal|동물|🐱 cat 고양이|🐶 dog 개|🐷 pig 돼지|🐮 cow 소|🐔 hen 암탉|🦊 fox 여우|🐝 bee 벌|🐜 ant 개미|🦆 duck 오리|🐟 fish 물고기
+food|먹을거리|🥚 egg 달걀|🥛 milk 우유|🍚 rice 밥|🎂 cake 케이크|🌽 corn 옥수수|🍐 pear 배|🍎 apple 사과|🍞 bread 빵|🍋 lemon 레몬|🍇 grape 포도
+body|내 몸|👁️ eye 눈|👂 ear 귀|👃 nose 코|👄 mouth 입|🙂 face 얼굴|🦷 tooth 이|✋ hand 손|💪 arm 팔|🦵 leg 다리|🦶 foot 발
+color|색깔|🔴 red 빨강|🔵 blue 파랑|🟢 green 초록|🟡 yellow 노랑|🟠 orange 주황|🟣 purple 보라|🟤 brown 갈색|⚫ black 검정|⚪ white 하양|🌸 pink 분홍
+number|숫자|1️⃣ one 하나|2️⃣ two 둘|3️⃣ three 셋|4️⃣ four 넷|5️⃣ five 다섯|6️⃣ six 여섯|7️⃣ seven 일곱|8️⃣ eight 여덟|9️⃣ nine 아홉|🔟 ten 열
+people|사람|👩 mom 엄마|👨 dad 아빠|👶 baby 아기|👦 boy 남자아이|👧 girl 여자아이|👨‍💼 man 남자|👩‍💼 woman 여자|🤴 king 왕|👸 queen 여왕|👫 friend 친구
+thing|물건|🎒 bag 가방|📖 book 책|🖊️ pen 펜|📏 ruler 자|☕ cup 컵|⚽ ball 공|📦 box 상자|🛏️ bed 침대|🔑 key 열쇠|🚪 door 문
+nature|자연·탈것|☀️ sun 해|🌙 moon 달|⭐ star 별|🌳 tree 나무|🌧️ rain 비|❄️ snow 눈|🚗 car 자동차|🚌 bus 버스|🚢 ship 배|🚲 bike 자전거`.split('\n').map(l => { const a = l.split('|'); return { id: a[0], name: a[1], L: a.slice(2).map(wordOf) }; });
+const themeOf = id => EASY.find(t => t.id === id);
+/* w 는 고른 낱말, k 는 지금 글자, got 은 다 쓴 글자마다 그은 획, fin 은 다 쓴 낱말 */
+const EZ = { th: 'animal', w: 0, k: 0, got: [], fin: new Set(), ch: 'c', i: 0, ink: [], cur: null, busy: false, miss: 0, demo: false, live: 'eLv' };
+const ezW = () => themeOf(EZ.th).L[EZ.w], ezEnd = () => EZ.got.length === ezW().w.length;
+function ezLetter(k) { const B = $('eB'); B._an = (B._an || 0) + 1; Object.assign(EZ, { k, ch: ezW().w[k], i: 0, ink: [], cur: null, busy: false, demo: false }); drawEz(); }
+function setEz(w) { EZ.w = w; EZ.got = []; EZ.miss = 0; ezLetter(0); }
+/* 위 줄 — 낱말 전체. 다 쓴 글자는 아이가 그은 획 그대로 남는다 */
+function ezLine() {
+  const s = ezW().w, w = wordW(s), W = Math.max(440, w + 30), x0 = r1(w / 2 - W / 2); let p = 0;
+  return '<svg viewBox="' + x0 + ' -9 ' + r1(W) + ' 168" aria-hidden="true"><path class="ru" d="M' + x0 + ' 0h' + W + 'M' + x0 + ' 150h' + W + '"/><path class="ru m" d="M' + x0 + ' 50h' + W + '"/><path class="ru b" d="M' + x0 + ' 100h' + W + '"/>' +
+    [...s].map((ch, i) => { const x = p, g = EZ.got[i], now = i === EZ.k && !g; p += GL[ch][0] + WG;
+      return (now ? '<rect x="' + (x - 5) + '" y="-6" width="' + (GL[ch][0] + 10) + '" height="162" rx="9"/>' : '') + '<g transform="translate(' + x + ' 0)">' + (g ? g.map(d => '<path class="ink" d="' + d + '"/>').join('') : '<path class="bg" d="' + DP(ch) + '"/>') + '</g>'; }).join('') + '</svg>';
+}
+function drawEz() {
+  const T = themeOf(EZ.th), w = ezW(), end = ezEnd(), n = strokesOf(EZ.ch).length;
+  chipOn($('eT'), EZ.th);
+  $('eW').innerHTML = T.L.map((o, i) => '<button type="button" class="ew' + (i === EZ.w ? ' on' : '') + '" data-i="' + i + '" aria-pressed="' + (i === EZ.w) + '"><span aria-hidden="true">' + o.e + '</span><b>' + o.w + '</b><i>' + o.m + '</i>' + (EZ.fin.has(o.w) ? '<em aria-label="다 씀">✓</em>' : '') + '</button>').join('');
+  $('eL').innerHTML = ezLine(); $('eL').setAttribute('aria-label', w.w + ' ' + w.m);
+  $('eB').innerHTML = end ? '<div class="ezd"><span aria-hidden="true">' + w.e + '</span><b>' + w.w + '</b><i>' + w.m + '</i></div>' : padSvg(EZ, true);
+  $('eM').textContent = end ? '참 잘했어요! ' + w.w + ' 낱말을 다 썼어요' : '「' + EZ.ch + '」 ' + (n === 1 ? '한 획으로 이어서 그어 보세요' : n + '획 가운데 ' + (EZ.i + 1) + '번째 획을 그어 보세요');
+  $('eM').classList.toggle('ok', end); $('eR').textContent = end ? '처음부터 다시' : '이 글자 다시'; $('eA').disabled = end;
+}
+function initEasy() {
+  $('eT').innerHTML = EASY.map(t => '<button class="chip" type="button" data-v="' + t.id + '">' + t.name + '</button>').join('');
+  $('eT').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { EZ.th = b.dataset.v; setEz(0); } });
+  $('eW').addEventListener('click', e => { const b = e.target.closest('.ew'); if (b) { setEz(+b.dataset.i); speak(ezW().w, true); } });
+  padOn($('eB'), EZ, { off: ezEnd, draw: drawEz, msg: $('eM'), done: () => {
+    EZ.got[EZ.k] = EZ.ink;
+    if (ezEnd()) { EZ.fin.add(ezW().w); drawEz(); speak(ezW().w, true); return; }
+    const at = [EZ.th, EZ.w, EZ.k, EZ.got].join(); EZ.busy = true; const G = EZ.got; $('eL').innerHTML = ezLine();
+    setTimeout(() => { if (EZ.busy && EZ.got === G && [EZ.th, EZ.w, EZ.k, EZ.got].join() === at) ezLetter(EZ.k + 1); }, 420);
+  } });
+  $('eS').addEventListener('click', () => speak(ezW().w));
+  $('eR').addEventListener('click', () => { if (ezEnd()) return setEz(EZ.w); EZ.got.length = Math.min(EZ.got.length, EZ.k); ezLetter(EZ.k); });
+  $('eA').addEventListener('click', () => padShow($('eB'), EZ, () => ezLetter(EZ.k)));
+  $('eX').addEventListener('click', () => { const T = themeOf(EZ.th), n = (EZ.w + 1) % T.L.length; setEz(n); speak(ezW().w, true); });
+  $('eP').addEventListener('click', () => { SH.k = 'easy'; SH.e = EZ.th; SH.p = 0; drawSh(); $('sheetCard').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  setEz(0);
 }
 
 /* ════════════════════════════════════════════════════════════
@@ -1010,10 +1116,10 @@ function initQuiz() {
 }
 
 /* ════════════════════════════════════════════════════════════
-   A4 인쇄 — 네 줄 쓰기 연습장 · 이름·낱말 쓰기 · 한 장 표 · 빈칸 시험지 (PDF 여러 쪽)
+   A4 인쇄 — 네 줄 쓰기 연습장 · 쉬운 낱말 · 이름·낱말 쓰기 · 한 장 표 · 빈칸 시험지 (PDF 여러 쪽)
    ════════════════════════════════════════════════════════════ */
 const PF = '"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif', PW = 2100, PH = 2970;      /* 1px = 0.1mm */
-const SH = { k: 'write', t: 'b', g: 'base', n: 4, dir: 'f', p: 0, seed: 1, w: 'Hong Gildong\napple\nThank you' };
+const SH = { k: 'write', t: 'b', g: 'base', n: 4, dir: 'f', p: 0, seed: 1, e: 'animal', w: 'Hong Gildong\napple\nThank you' };
 const INK = '#16203a', SUB = '#55617c', LINE = '#c3cde2', HOT = '#c2410c';
 function mulberry(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 const sheetSet = () => ROWS[SH.g].flatMap(r => r.cells);
@@ -1024,7 +1130,8 @@ const PER = 9;                                             /* 한 쪽에 아홉 
 const wordLines = () => SH.w.split(/\n+/).map(s => s.replace(/[^A-Za-z .'-]/g, '').replace(/\s+/g, ' ').trim()).filter(s => /[A-Za-z]/.test(s)).slice(0, 12);
 /* 낱말 줄은 두 줄씩(따라 쓰기 + 빈 줄) 쪽을 넘지 않게 */
 const WPER = 4;
-function pagesN() { return SH.k === 'write' ? Math.ceil(sheetSet().length / PER) : SH.k === 'word' ? Math.max(1, Math.ceil(wordLines().length / WPER)) : SH.k === 'chart' ? 1 : 2; }
+const easySet = () => SH.e === 'all' ? EASY : [themeOf(SH.e)];
+function pagesN() { return SH.k === 'write' ? Math.ceil(sheetSet().length / PER) : SH.k === 'word' ? Math.max(1, Math.ceil(wordLines().length / WPER)) : SH.k === 'easy' ? easySet().length : SH.k === 'chart' ? 1 : 2; }
 function txt(c, s, x, y, z, w, f, a) { c.font = w + ' ' + z + 'px ' + PF; c.fillStyle = f; c.textAlign = a || 'center'; c.textBaseline = 'middle'; c.fillText(s, x, y); }
 /* 글자를 x(왼쪽), y(맨 윗줄), 배율 k 로 */
 function gly(c, t, x, y, k, col, nums, w) {
@@ -1063,6 +1170,21 @@ function drawSheet(cv, page, W) {
         const full = S.reduce((a, t) => a + shapeOf(t).w, 0) + (S.length - 1) * 22; let x = x0 + lab + i * cw + (cw - full * z) / 2;
         if (i) { c.strokeStyle = '#e8edf6'; c.lineWidth = 2; c.beginPath(); c.moveTo(x0 + lab + i * cw, y); c.lineTo(x0 + lab + i * cw, y + 150 * z); c.stroke(); }
         if (i === 0 || i <= SH.n) S.forEach(t => { gly(c, t, x, y, z, i === 0 ? INK : FAINT[i <= SH.n / 2 ? 0 : 1], i === 0); x += (shapeOf(t).w + 22) * z; });
+      }
+    });
+    return cv;
+  }
+  if (SH.k === 'easy') {                                   /* 갈래 하나에 한 쪽 — 그림 · 진한 보기 · 흐린 글자 · 빈칸 */
+    const T = easySet()[page], x0 = 130, lab = 330, wd = PW - 260 - lab, y0 = 300, rh = 257, far = Math.max(...T.L.map(o => wordW(o.w))), n = far * 1.3 < wd / 4 - 30 ? 4 : 3, cw = wd / n, z = Math.min(1.3, (cw - 76) / far);
+    txt(c, '쉬운 낱말 쓰기 — ' + T.name, x0, 130, 74, 800, INK, 'left'); txt(c, '소문자' + (P > 1 ? ' · ' + (page + 1) + ' / ' + P + '쪽' : ''), x0, 212, 38, 700, SUB, 'left'); nameLine(c);
+    txt(c, '흐린 글자를 따라 쓰고, 빈칸에 혼자 써 보세요', PW - 130, 212, 34, 700, SUB, 'right');
+    T.L.forEach((o, r) => {
+      const y = y0 + r * rh, h = 150 * z, w = wordW(o.w) * z;
+      txt(c, o.e, x0 + 62, y + h / 2 + 4, 96, 400, INK); txt(c, o.m, x0 + 222, y + h / 2, o.m.length > 3 ? 42 : 50, 800, INK);
+      rules(c, x0 + lab, y, wd, z);
+      for (let i = 0; i < n; i++) {
+        const x = x0 + lab + i * cw; if (i) { c.strokeStyle = '#e8edf6'; c.lineWidth = 2; c.beginPath(); c.moveTo(x, y); c.lineTo(x, y + h); c.stroke(); }
+        if (i < n - 1) drawWord(c, o.w, x + (cw - w) / 2, y, z, i ? FAINT[i - 1] : INK);
       }
     });
     return cv;
@@ -1135,23 +1257,24 @@ async function pdfOf(n, draw) {
   put('trailer\n<</Size ' + N + '/Root 1 0 R>>\nstartxref\n' + x + '\n%%EOF\n');
   return new Blob(parts, { type: 'application/pdf' });
 }
-const SHN = { write: '쓰기 연습장', word: '이름·낱말 연습장', chart: '한 장 표', test: '시험지' };
+const SHN = { write: '쓰기 연습장', easy: '쉬운 낱말 연습장', word: '이름·낱말 연습장', chart: '한 장 표', test: '시험지' };
 function drawSh() {
-  chipOn($('sK'), SH.k); chipOn($('sT'), SH.t); chipOn($('sG'), SH.g); chipOn($('sN'), String(SH.n)); chipOn($('sD'), SH.dir);
+  chipOn($('sK'), SH.k); chipOn($('sT'), SH.t); chipOn($('sG'), SH.g); chipOn($('sN'), String(SH.n)); chipOn($('sD'), SH.dir); chipOn($('sE'), SH.e);
   const show = (id, on) => $(id).classList.toggle('hide', !on);
-  show('sNf', SH.k === 'write'); show('sDf', SH.k === 'test'); show('sD', SH.g === 'base'); show('sGf', SH.k !== 'word'); show('sTf', SH.k !== 'word' && SH.g === 'base'); show('sWf', SH.k === 'word');
+  show('sNf', SH.k === 'write'); show('sDf', SH.k === 'test'); show('sD', SH.g === 'base'); const own = SH.k === 'word' || SH.k === 'easy'; show('sGf', !own); show('sTf', !own && SH.g === 'base'); show('sEf', SH.k === 'easy'); show('sWf', SH.k === 'word');
   const P = pagesN(); SH.p = clamp(SH.p, 0, P - 1); drawSheet($('sC'), SH.p, 840);
   if (SH.k === 'word') { const all = SH.w.split(/\n+/).filter(s => s.trim()).length, n = wordLines().length; $('sWm').textContent = !n ? '영어 글자를 한 줄에 하나씩 적으세요.' : /[^A-Za-z .'\-\n]/.test(SH.w) ? '영어 글자와 빈칸 · . - \' 만 그려요. 나머지는 뺐어요.' : all > 12 ? '열두 줄까지만 그려요.' : n + '줄 · ' + P + '쪽'; }
   $('sPg').textContent = (SH.p + 1) + ' / ' + P + '쪽' + (SH.k === 'test' && SH.p === 1 ? ' (답)' : ''); $('sPv').disabled = SH.p === 0; $('sNx').disabled = SH.p === P - 1;
   $('sPdf').disabled = $('sPng').disabled = SH.k === 'word' && !wordLines().length;
 }
 function initSheet() {
-  [['sK', 'k'], ['sT', 't'], ['sG', 'g'], ['sN', 'n'], ['sD', 'dir']].forEach(a => $(a[0]).addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { SH[a[1]] = a[1] === 'n' ? +b.dataset.v : b.dataset.v; SH.p = 0; drawSh(); } }));
+  $('sE').innerHTML = EASY.map(t => '<button class="chip" type="button" data-v="' + t.id + '">' + t.name + '</button>').join('') + '<button class="chip" type="button" data-v="all">모두 ' + EASY.length + '쪽</button>';
+  [['sE', 'e'], ['sK', 'k'], ['sT', 't'], ['sG', 'g'], ['sN', 'n'], ['sD', 'dir']].forEach(a => $(a[0]).addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { SH[a[1]] = a[1] === 'n' ? +b.dataset.v : b.dataset.v; SH.p = 0; drawSh(); } }));
   $('sPv').addEventListener('click', () => { SH.p--; drawSh(); }); $('sNx').addEventListener('click', () => { SH.p++; drawSh(); });
   $('sSh').addEventListener('click', () => { SH.seed = 1 + rnd(9999); SH.p = 0; drawSh(); });
   $('sW').value = SH.w; $('sW').addEventListener('input', () => { SH.w = $('sW').value; drawSh(); });
   const save = (id, f) => $(id).addEventListener('click', async () => { const x = $(id); x.disabled = true; try { await f(); } catch (q) { toast('저장하지 못했어요. 다시 눌러 주세요.', 3600); (window.__errs = window.__errs || []).push(String(q)); } x.disabled = false; });
-  const nm = () => 'alphabet_' + SH.k + (SH.k === 'word' ? '' : SH.g === 'duo' ? '_sounds' : '_' + { h: 'upper', k: 'lower', b: 'both' }[SH.t]), jo = () => /지$|표$/.test(SHN[SH.k]) ? '를' : '을';
+  const nm = () => 'alphabet_' + SH.k + (SH.k === 'word' ? '' : SH.k === 'easy' ? '_' + SH.e : SH.g === 'duo' ? '_sounds' : '_' + { h: 'upper', k: 'lower', b: 'both' }[SH.t]), jo = () => /지$|표$/.test(SHN[SH.k]) ? '를' : '을';
   save('sPdf', async () => { const n = pagesN(); download(await pdfOf(n, i => drawSheet(document.createElement('canvas'), i, 1890)), nm() + '.pdf'); DONE.show('알파벳 ' + SHN[SH.k] + jo() + ' A4 ' + n + '쪽 PDF로 저장했어요.', ['인쇄 창에서 용지는 <b>A4</b>, 방향은 <b>세로</b>를 고르세요.', SH.k === 'test' ? '마지막 쪽은 답이에요. 문제만 뽑으려면 <b>1쪽</b>만 고르세요.' : '필요한 쪽만 뽑으려면 인쇄 창에서 쪽 번호를 적으세요.']); });
   save('sPng', async () => { download(await canvasBlob(drawSheet(document.createElement('canvas'), SH.p, 1890)), nm() + '_' + (SH.p + 1) + '.png'); DONE.show('알파벳 ' + SHN[SH.k] + ' ' + (SH.p + 1) + '쪽을 그림으로 저장했어요.', ['지금 보이는 쪽만 저장돼요. 전체가 필요하면 PDF로 저장하세요.']); });
   drawSh();
@@ -1401,7 +1524,7 @@ const AD = {
     return r.height > 0 && r.bottom > 0 && r.top < window.innerHeight;
   },
   /* 하단 오버형 — 아래쪽 안내 글(대문자 쓰는 때·헷갈리는 글자·자주 묻는 질문)을 읽는 구간에서만 올라온다.
-     표·퀴즈·연습장·이름·따라 쓰기·완료 카드 가운데 하나라도 화면에 보이면 내린다. 앱 안 안내 창이 떠 있어도 내린다 */
+     표·쉬운 낱말·퀴즈·연습장·이름·따라 쓰기·완료 카드 가운데 하나라도 화면에 보이면 내린다. 앱 안 안내 창이 떠 있어도 내린다 */
   sync() {
     if (this.off || this.pc || !this.overlay || !this.started) return;
     const modal = document.body.classList.contains('ia-lock');
@@ -1430,12 +1553,12 @@ const AD = {
   hideDone() { $('doneCard').classList.add('hide'); this.sync(); }
 };
 /* 오버형을 내려 두는 카드 — 표·퀴즈·연습장·이름·따라 쓰기·저장 완료. 고르고 고치는 동안에는 광고를 올리지 않는다 */
-const WORK_CARDS = ['chartCard', 'quizCard', 'sheetCard', 'nameCard', 'writeCard', 'doneCard'];
+const WORK_CARDS = ['chartCard', 'easyCard', 'quizCard', 'sheetCard', 'nameCard', 'writeCard', 'doneCard'];
 /* 저장 완료 카드 — DONE 으로 부른다 */
 const DONE = { show: (msg, steps) => AD.done(msg, steps), hide: () => AD.hideDone() };
 
 /* ════════════════════════════════════════════════════════════
-   시작 — 링크의 글자(#k=A)나 자리(#quiz #sheet #name #write)
+   시작 — 링크의 글자(#k=A)나 자리(#quiz #sheet #name #write #easy)
    ════════════════════════════════════════════════════════════ */
 function goExternal() {
   const u = externalUrl();
@@ -1445,11 +1568,11 @@ function loadHash() {
   let h = ''; try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
   const m = /^k=([A-Za-z]{1,2})$/.exec(h), c = m && BYK.get(m[1]);
   if (c) { if (c.g === 'base' && !isUp(m[1])) ST.t = 'k'; else if (ST.t === 'k') ST.t = 'b'; ST.g = c.g; ST.cur = m[1]; drawChart(); setWrite(m[1]); return; }
-  if (/^(quiz|sheet|name|write)$/.test(h)) $(h + 'Card').scrollIntoView();
+  if (/^(quiz|sheet|name|write|easy)$/.test(h)) $(h + 'Card').scrollIntoView();
 }
 function init() {
   pickVoice(); try { speechSynthesis.addEventListener('voiceschanged', pickVoice); } catch (e) { /* 무시 */ }
-  initInApp(); initChart(); initWrite(); initQuiz(); initSheet(); initName();
+  initInApp(); initChart(); initWrite(); initEasy(); initQuiz(); initSheet(); initName();
   loadHash(); window.addEventListener('hashchange', loadHash);
 
   $('iaGo').addEventListener('click', goExternal);
